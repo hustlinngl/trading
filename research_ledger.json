@@ -3595,10 +3595,162 @@
       "purpose": "master_tune_final_holdout",
       "run_id": "master_tune_final_holdout:2026-11-15T13:15:15.169877+00:00",
       "scope": "LINK/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "c14282c948e064055641dc01:1",
+      "accessed_at": "2026-11-22T12:43:21.346962+00:00",
+      "dataset_fingerprint": "e994944e1b9b01886fcfd99a1420f44d",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "c14282c948e064055641dc01",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "BTC/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 14,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T12:43:21.346884+00:00",
+      "scope": "BTC/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "2e146407780ee761fd9706a8:1",
+      "accessed_at": "2026-11-22T12:53:45.196467+00:00",
+      "dataset_fingerprint": "21ae9405601570074536003db5962862",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "2e146407780ee761fd9706a8",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "ETH/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 16,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T12:53:45.196395+00:00",
+      "scope": "ETH/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "9dda625c9f4791d0c191d3d0:1",
+      "accessed_at": "2026-11-22T13:03:43.949370+00:00",
+      "dataset_fingerprint": "a4f8dd7bc4fd1dca9f41b537574c115f",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "9dda625c9f4791d0c191d3d0",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "BNB/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 18,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T13:03:43.949284+00:00",
+      "scope": "BNB/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "31bf90ae612e806d13107659:1",
+      "accessed_at": "2026-11-22T13:13:56.240010+00:00",
+      "dataset_fingerprint": "e79ad5c9e94097e088f627a7ddc6a3e7",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "31bf90ae612e806d13107659",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "SOL/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 14,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T13:13:56.239944+00:00",
+      "scope": "SOL/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "0f7f139bb9a5540eae0bd391:1",
+      "accessed_at": "2026-11-22T13:24:42.822077+00:00",
+      "dataset_fingerprint": "c2aa07c0d06380be285e4bde695f2e8e",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "0f7f139bb9a5540eae0bd391",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "XRP/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 14,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T13:24:42.822007+00:00",
+      "scope": "XRP/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "1efff5c062d700636c8b9c71:1",
+      "accessed_at": "2026-11-22T13:34:51.896208+00:00",
+      "dataset_fingerprint": "bbd51fc260f5ff37a7adc565ef8c52f9",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "1efff5c062d700636c8b9c71",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "ADA/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 21,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T13:34:51.896130+00:00",
+      "scope": "ADA/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "2ff34b4a698d03c37c0a2438:1",
+      "accessed_at": "2026-11-22T13:45:37.135103+00:00",
+      "dataset_fingerprint": "40b9b75cf71330ff6334f9f8c081df9f",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "2ff34b4a698d03c37c0a2438",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "DOGE/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 16,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T13:45:37.135034+00:00",
+      "scope": "DOGE/USDT|15m|adaptive_signal"
+    },
+    {
+      "access_id": "b309898bc4dddef8885640ec:1",
+      "accessed_at": "2026-11-22T13:55:58.601781+00:00",
+      "dataset_fingerprint": "5bb04748602c049b4a212355bf790475",
+      "holdout_end": "2026-11-20 23:45:00+00:00",
+      "holdout_frac": 0.15,
+      "holdout_key": "b309898bc4dddef8885640ec",
+      "holdout_start": "2026-05-04 10:45:00+00:00",
+      "metadata": {
+        "holdout_end": "2026-11-20 23:45:00+00:00",
+        "holdout_start": "2026-05-04 10:45:00+00:00",
+        "symbol": "LINK/USDT",
+        "timeframe": "15m"
+      },
+      "overlapping_prior_run_count": 13,
+      "purpose": "master_tune_final_holdout",
+      "run_id": "master_tune_final_holdout:2026-11-22T13:55:58.601719+00:00",
+      "scope": "LINK/USDT|15m|adaptive_signal"
     }
   ],
   "schema_version": 2,
-  "total_trials": 2445,
+  "total_trials": 2925,
   "trial_runs": [
     {
       "count": 3,
@@ -4314,7 +4466,111 @@
       },
       "recorded_at": "2026-11-15T13:12:15.906919+00:00",
       "run_id": "master_tune:2026-11-15T13:12:15.906916+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2505,
+      "cumulative_trials_before": 2445,
+      "dataset_fingerprint": "e994944e1b9b01886fcfd99a1420f44d",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T12:40:18.128856+00:00",
+      "run_id": "master_tune:2026-11-22T12:40:18.128853+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2565,
+      "cumulative_trials_before": 2505,
+      "dataset_fingerprint": "21ae9405601570074536003db5962862",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T12:50:39.357918+00:00",
+      "run_id": "master_tune:2026-11-22T12:50:39.357916+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2625,
+      "cumulative_trials_before": 2565,
+      "dataset_fingerprint": "a4f8dd7bc4fd1dca9f41b537574c115f",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T13:00:39.457250+00:00",
+      "run_id": "master_tune:2026-11-22T13:00:39.457247+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2685,
+      "cumulative_trials_before": 2625,
+      "dataset_fingerprint": "e79ad5c9e94097e088f627a7ddc6a3e7",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T13:10:53.417807+00:00",
+      "run_id": "master_tune:2026-11-22T13:10:53.417804+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2745,
+      "cumulative_trials_before": 2685,
+      "dataset_fingerprint": "c2aa07c0d06380be285e4bde695f2e8e",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T13:21:11.449565+00:00",
+      "run_id": "master_tune:2026-11-22T13:21:11.449562+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2805,
+      "cumulative_trials_before": 2745,
+      "dataset_fingerprint": "bbd51fc260f5ff37a7adc565ef8c52f9",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T13:31:44.897797+00:00",
+      "run_id": "master_tune:2026-11-22T13:31:44.897794+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2865,
+      "cumulative_trials_before": 2805,
+      "dataset_fingerprint": "40b9b75cf71330ff6334f9f8c081df9f",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T13:42:01.684203+00:00",
+      "run_id": "master_tune:2026-11-22T13:42:01.684200+00:00"
+    },
+    {
+      "count": 60,
+      "cumulative_trials_after": 2925,
+      "cumulative_trials_before": 2865,
+      "dataset_fingerprint": "5bb04748602c049b4a212355bf790475",
+      "kind": "master_tune",
+      "metadata": {
+        "holdout_frac": 0.15,
+        "requested_trials": 60
+      },
+      "recorded_at": "2026-11-22T13:52:53.795839+00:00",
+      "run_id": "master_tune:2026-11-22T13:52:53.795836+00:00"
     }
   ],
-  "updated_at": "2026-11-15T13:15:15.169944+00:00"
+  "updated_at": "2026-11-22T13:55:58.601788+00:00"
 }
